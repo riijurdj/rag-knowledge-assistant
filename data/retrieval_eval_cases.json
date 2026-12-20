@@ -1,0 +1,170 @@
+[
+  {
+    "id": "exact_01",
+    "question": "What does SEC-POL-014 require regarding multi-factor authentication?",
+    "type": "exact",
+    "expected_source": "it_security_policy.md",
+    "expected_phrase": "must enable multi-factor authentication (MFA) on their corporate account within"
+  },
+  {
+    "id": "exact_02",
+    "question": "What is required for VPN access to internal systems from outside the office?",
+    "type": "exact",
+    "expected_source": "it_security_policy.md",
+    "expected_phrase": "requires a connection through the company VPN client (GlobalProtect)"
+  },
+  {
+    "id": "exact_03",
+    "question": "What is Form 16?",
+    "type": "exact",
+    "expected_source": "payroll_faq.txt",
+    "expected_phrase": "Form 16 is the annual tax certificate summarizing salary paid and tax deducted at source"
+  },
+  {
+    "id": "exact_04",
+    "question": "What does LOP mean on my payslip?",
+    "type": "exact",
+    "expected_source": "payroll_faq.txt",
+    "expected_phrase": "LOP stands for Loss of Pay"
+  },
+  {
+    "id": "exact_05",
+    "question": "What is expense code EXP-07 used for?",
+    "type": "exact",
+    "expected_source": "expense_codes.txt",
+    "expected_phrase": "EXP-07: Client Entertainment"
+  },
+  {
+    "id": "exact_06",
+    "question": "What does expense code EXP-12 cover?",
+    "type": "exact",
+    "expected_source": "expense_codes.txt",
+    "expected_phrase": "EXP-12: Software and SaaS Subscriptions"
+  },
+  {
+    "id": "exact_07",
+    "question": "What is COC-001?",
+    "type": "exact",
+    "expected_source": "code_of_conduct.md",
+    "expected_phrase": "Code of Conduct (COC-001)"
+  },
+  {
+    "id": "exact_08",
+    "question": "How many days of annual leave do full-time employees get per year?",
+    "type": "exact",
+    "expected_source": "leave_policy.pdf",
+    "expected_phrase": "18 days of annual leave per calendar year"
+  },
+  {
+    "id": "exact_09",
+    "question": "What is the per-diem meal allowance for domestic travel?",
+    "type": "exact",
+    "expected_source": "travel_reimbursement.md",
+    "expected_phrase": "Domestic travel: $45 per day."
+  },
+  {
+    "id": "exact_10",
+    "question": "How many days per week can eligible employees work remotely?",
+    "type": "exact",
+    "expected_source": "work_from_home.txt",
+    "expected_phrase": "work remotely up to 3 days per week"
+  },
+  {
+    "id": "exact_11",
+    "question": "What is the annual health insurance coverage limit per employee?",
+    "type": "exact",
+    "expected_source": "health_benefits.md",
+    "expected_phrase": "covers eligible medical expenses up to"
+  },
+  {
+    "id": "exact_12",
+    "question": "What is the maximum reimbursement for a client entertainment event under EXP-07?",
+    "type": "exact",
+    "expected_source": "expense_codes.txt",
+    "expected_phrase": "Maximum $150 per event."
+  },
+  {
+    "id": "para_01",
+    "question": "Can I get my home internet paid for if I work from home?",
+    "type": "paraphrase",
+    "expected_source": "work_from_home.txt",
+    "expected_phrase": "a monthly internet stipend of $30"
+  },
+  {
+    "id": "para_02",
+    "question": "Do I need to give advance notice before taking a planned vacation day?",
+    "type": "paraphrase",
+    "expected_source": "leave_policy.pdf",
+    "expected_phrase": "at least 5 business days in advance"
+  },
+  {
+    "id": "para_03",
+    "question": "If I'm out sick for just one day, do I need a doctor to confirm it?",
+    "type": "paraphrase",
+    "expected_source": "leave_policy.pdf",
+    "expected_phrase": "No doctor's note is required for sick leave absences under 3"
+  },
+  {
+    "id": "para_04",
+    "question": "What happens to my pay if I take time off beyond my leave entitlement?",
+    "type": "paraphrase",
+    "expected_source": "payroll_faq.txt",
+    "expected_phrase": "LOP is deducted when an employee takes unpaid leave"
+  },
+  {
+    "id": "para_05",
+    "question": "When will I receive my annual tax document from the company?",
+    "type": "paraphrase",
+    "expected_source": "payroll_faq.txt",
+    "expected_phrase": "issued by June 15 each year and is available for download"
+  },
+  {
+    "id": "para_06",
+    "question": "Do I need approval before buying new work software?",
+    "type": "paraphrase",
+    "expected_source": "expense_codes.txt",
+    "expected_phrase": "Requires review by IT Security before purchase"
+  },
+  {
+    "id": "para_07",
+    "question": "Will the company reimburse me for driving my own car to a client site?",
+    "type": "paraphrase",
+    "expected_source": "expense_codes.txt",
+    "expected_phrase": "reimbursed at $0.67 per mile"
+  },
+  {
+    "id": "para_08",
+    "question": "Is there a time limit on reporting a missing work laptop?",
+    "type": "paraphrase",
+    "expected_source": "it_security_policy.md",
+    "expected_phrase": "reported to IT Security within"
+  },
+  {
+    "id": "para_09",
+    "question": "Does the company cover my spouse under the medical plan?",
+    "type": "paraphrase",
+    "expected_source": "health_benefits.md",
+    "expected_phrase": "spouse or registered domestic partner"
+  },
+  {
+    "id": "para_10",
+    "question": "How soon after joining do I need to sign up for medical coverage?",
+    "type": "paraphrase",
+    "expected_source": "health_benefits.md",
+    "expected_phrase": "New employees may enroll themselves and eligible dependents within"
+  },
+  {
+    "id": "para_11",
+    "question": "Who do I need to tell if a family member joins the team I manage?",
+    "type": "paraphrase",
+    "expected_source": "code_of_conduct.md",
+    "expected_phrase": "hiring or supervising a family member"
+  },
+  {
+    "id": "para_12",
+    "question": "What happens with my laptop and badge on my first day?",
+    "type": "paraphrase",
+    "expected_source": "onboarding_guide.md",
+    "expected_phrase": "IT issues the company laptop and walks the new hire through"
+  }
+]

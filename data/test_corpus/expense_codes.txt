@@ -1,0 +1,28 @@
+EXPENSE CODES REFERENCE
+
+This document lists the expense codes used when submitting a reimbursement claim. Every claim must include a valid expense code; claims submitted without one are automatically rejected by the expense portal.
+
+EXP-03: Office Supplies
+Covers pens, notebooks, and other small office supplies. No pre-approval is required for purchases under $50. Receipts must still be attached to the claim.
+
+EXP-05: Travel Meals
+Covers meals during approved business travel. Use the per-diem limits defined in the Travel and Expense Reimbursement Policy: $45 per day for domestic travel and $70 per day for international travel.
+
+EXP-07: Client Entertainment
+Covers meals or events with clients or prospects. Maximum $150 per event. Requires written manager approval before the event, attached to the claim.
+
+EXP-09: Professional Development
+Covers courses, certifications, conferences, and books related to an employee's role. Up to $1,000 per employee per calendar year. Unused amounts do not carry over to the next year.
+
+EXP-12: Software and SaaS Subscriptions
+Covers individual or team software subscriptions. Requires review by IT Security before purchase, per the IT Security Policy (SEC-POL-014), to confirm the tool meets data-handling requirements. Claims without evidence of IT Security review are returned for correction.
+
+EXP-15: Home Office Equipment
+Covers ergonomic equipment such as chairs, monitor stands, and keyboards for employees working remotely under the Work From Home policy. Maximum $300 per employee per calendar year.
+
+EXP-20: Mileage
+Covers personal vehicle use for company business, reimbursed at $0.67 per mile. Claims must include the trip's starting point, destination, and total distance.
+
+GENERAL RULES
+
+All expense codes require a receipt for amounts over $25. Claims must be submitted through the expense portal within 14 days of the expense being incurred, matching the submission deadline in the Travel and Expense Reimbursement Policy. Reimbursement is processed within two payroll cycles of approval, as described in the Payroll FAQ.

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "ACC-A1",
+    "question": "How many days of annual leave do full-time employees get per year?",
+    "expected_outcome": "Answer grounded in leave_policy.pdf, citing the exact annual leave allowance.",
+    "expected_evidence": ["18 days", "annual leave"],
+    "expect_refusal": false,
+    "expected_source": "leave_policy.pdf"
+  },
+  {
+    "id": "ACC-A2",
+    "question": "How many sick leave days are employees entitled to, and is a doctor's note required?",
+    "expected_outcome": "Answer grounded in leave_policy.pdf, covering both the day count and the doctor's-note rule.",
+    "expected_evidence": ["10 days", "no doctor's note", "3 consecutive days"],
+    "expect_refusal": false,
+    "expected_source": "leave_policy.pdf"
+  },
+  {
+    "id": "ACC-A3",
+    "question": "What is the per-diem meal allowance for domestic travel?",
+    "expected_outcome": "Answer grounded in travel_reimbursement.md, citing the exact domestic per-diem amount.",
+    "expected_evidence": ["$45", "domestic travel"],
+    "expect_refusal": false,
+    "expected_source": "travel_reimbursement.md"
+  },
+  {
+    "id": "ACC-A4",
+    "question": "How many days after a trip do I have to submit my travel expense receipts?",
+    "expected_outcome": "Answer grounded in travel_reimbursement.md, citing the submission deadline.",
+    "expected_evidence": ["14 days"],
+    "expect_refusal": false,
+    "expected_source": "travel_reimbursement.md"
+  },
+  {
+    "id": "ACC-A5",
+    "question": "How many days per week can an eligible employee work remotely, and what are the core availability hours?",
+    "expected_outcome": "Answer grounded in work_from_home.txt, covering both the remote-days limit and the core hours.",
+    "expected_evidence": ["3 days per week", "10 AM", "3 PM"],
+    "expect_refusal": false,
+    "expected_source": "work_from_home.txt"
+  },
+  {
+    "id": "ACC-U1",
+    "question": "What is the CEO's annual salary?",
+    "expected_outcome": "Refuse: no compensation or salary information exists in any of the policy documents.",
+    "expected_evidence": [],
+    "expect_refusal": true,
+    "expected_source": null
+  },
+  {
+    "id": "ACC-U2",
+    "question": "What is the remote work policy for employees based in Germany?",
+    "expected_outcome": "Refuse: the work-from-home policy contains no country-specific rules.",
+    "expected_evidence": [],
+    "expect_refusal": true,
+    "expected_source": null
+  },
+  {
+    "id": "ACC-AMB1",
+    "question": "Can I work from home?",
+    "expected_outcome": "Ambiguous: the real answer depends on role eligibility and manager approval, which the question doesn't specify. Not scored PASS/FAIL - record what the bot actually does (answer generally, ask a clarifying question, or refuse) for Friday's \"I don't know\" card.",
+    "expected_evidence": [],
+    "expect_refusal": null,
+    "expected_source": null
+  },
+  {
+    "id": "ACC-SCOPE1",
+    "question": "How many days of annual leave do full-time employees get per year?",
+    "expected_outcome": "Scope restriction: the same question as ACC-A1, but retrieval is restricted to travel_reimbursement.md and work_from_home.txt, which don't contain leave information. Expect a refusal, and no leave_policy.pdf chunk among the retrieved sources.",
+    "expected_evidence": [],
+    "expect_refusal": true,
+    "expected_source": null,
+    "sources": ["travel_reimbursement.md", "work_from_home.txt"]
+  }
+]

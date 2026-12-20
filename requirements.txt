@@ -1,0 +1,27 @@
+google-genai
+python-dotenv
+pydantic
+numpy
+chromadb
+langchain
+langchain-text-splitters
+httpx
+streamlit
+pypdf
+fastapi
+uvicorn
+rank_bm25
+sentence-transformers
+gradio
+
+# Phase 3 (LangChain)
+langchain-core
+langchain-ollama
+langchain-openai
+langchain-anthropic
+langchain-groq
+langgraph
+langsmith
+# keep these below the newest majors: google-genai / langgraph-sdk conflict otherwise
+websockets<17
+tenacity<9.2

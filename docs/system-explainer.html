@@ -1,0 +1,191 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    width: 1600px; height: 900px;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #ffffff;
+    color: #1a2733;
+  }
+  .slide {
+    width: 1600px; height: 900px;
+    padding: 36px 48px 28px 48px;
+    display: flex;
+    flex-direction: column;
+  }
+  h1 {
+    margin: 0 0 4px 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #0f2a43;
+  }
+  .subtitle {
+    margin: 0 0 18px 0;
+    font-size: 15px;
+    color: #5a6b7a;
+  }
+  .flow-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .flow-label {
+    width: 150px;
+    flex: 0 0 150px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f2a43;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    line-height: 1.3;
+  }
+  .flow-steps {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 0;
+  }
+  .step {
+    background: #eef4fb;
+    border: 1.5px solid #bcd3ea;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #163a5c;
+    text-align: center;
+    line-height: 1.25;
+    min-width: 108px;
+    flex: 1;
+  }
+  .step.optional {
+    background: #fbfbfb;
+    border: 1.5px dashed #a9b6c2;
+    color: #5a6b7a;
+    font-weight: 500;
+  }
+  .step.output {
+    background: #e9f7ee;
+    border: 1.5px solid #a8dcb9;
+    color: #1f5c38;
+  }
+  .arrow {
+    flex: 0 0 26px;
+    text-align: center;
+    color: #8a99a6;
+    font-size: 18px;
+  }
+  .flows {
+    border: 1px solid #e3e9ee;
+    border-radius: 14px;
+    padding: 18px 20px 16px 20px;
+    background: #fafcfe;
+    margin-bottom: 18px;
+  }
+  .cols {
+    display: flex;
+    gap: 18px;
+    flex: 1;
+  }
+  .col {
+    flex: 1;
+    border-radius: 14px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  .col h2 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .col ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+  .col li { margin-bottom: 6px; }
+  .col.good { background: #eefaf0; border: 1px solid #bfe8c9; }
+  .col.good h2 { color: #1f6b3a; }
+  .col.fail { background: #fdf3ee; border: 1px solid #f2cdb8; }
+  .col.fail h2 { color: #a0501f; }
+  .col.trust { background: #eef3fb; border: 1px solid #bcd3ea; }
+  .col.trust h2 { color: #1a4a7a; }
+  .footer-note {
+    margin-top: 14px;
+    font-size: 11.5px;
+    color: #8a99a6;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="slide">
+  <h1>How the HR Policy Assistant Works</h1>
+  <p class="subtitle">A retrieval-augmented question-answering system: it reads your documents, finds the most relevant passages, and answers using only that evidence.</p>
+
+  <div class="flows">
+    <div class="flow-row">
+      <div class="flow-label">Adding a&nbsp;document</div>
+      <div class="flow-steps">
+        <div class="step">Upload</div><div class="arrow">&#8594;</div>
+        <div class="step">Read &amp; extract text</div><div class="arrow">&#8594;</div>
+        <div class="step">Tag department &amp; type</div><div class="arrow">&#8594;</div>
+        <div class="step">Split into passages</div><div class="arrow">&#8594;</div>
+        <div class="step">Convert to searchable form</div><div class="arrow">&#8594;</div>
+        <div class="step output">Added to the index</div>
+      </div>
+    </div>
+    <div class="flow-row">
+      <div class="flow-label">Asking a&nbsp;question</div>
+      <div class="flow-steps">
+        <div class="step">Employee's question</div><div class="arrow">&#8594;</div>
+        <div class="step">Apply document filters</div><div class="arrow">&#8594;</div>
+        <div class="step">Find closest passages</div><div class="arrow">&#8594;</div>
+        <div class="step optional">Re-rank candidates<br><span style="font-size:11px;">(built, not on by default)</span></div><div class="arrow">&#8594;</div>
+        <div class="step">Generate answer from evidence</div><div class="arrow">&#8594;</div>
+        <div class="step output">Answer + sources + evidence badge</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div class="col good">
+      <h2>&#10003; What it does well</h2>
+      <ul>
+        <li>Finds relevant passages across many documents in seconds, in plain language.</li>
+        <li>Always shows its sources, so every answer can be checked.</li>
+        <li>Refuses to guess when the documents don't contain the answer, instead of inventing one.</li>
+        <li>Lets employees narrow a search to specific documents, departments, or document types.</li>
+      </ul>
+    </div>
+    <div class="col fail">
+      <h2>&#9888; Where it can fail</h2>
+      <ul>
+        <li>Scanned, image-only PDFs can't be read &mdash; no text recognition yet.</li>
+        <li>Doesn't know if a policy is outdated or has been replaced.</li>
+        <li>Document filters narrow a search; they are not login-based access permissions.</li>
+        <li>Can retrieve a passage that sounds relevant but doesn't truly answer the question.</li>
+        <li>Automatic document tagging is helpful but imperfect.</li>
+      </ul>
+    </div>
+    <div class="col trust">
+      <h2>&#128274; When to trust its answers</h2>
+      <ul>
+        <li>A <b>Strong</b> evidence badge means a close match was found &mdash; still verify the source.</li>
+        <li><b>Partial</b> or <b>Weak</b> badges mean treat the answer as a lead, not a final answer.</li>
+        <li>Always open and read the cited source before acting on it.</li>
+        <li>For pay, legal matters, or termination decisions, confirm with HR &mdash; don't rely on this alone.</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="footer-note">Evidence badge reflects how closely the retrieved passage matches the question &mdash; not whether the answer is correct. See docs/stakeholder-guide.md for full detail.</p>
+</div>
+</body>
+</html>

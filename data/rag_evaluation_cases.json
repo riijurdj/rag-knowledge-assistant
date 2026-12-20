@@ -1,0 +1,33 @@
+[
+  {
+    "id": "E1",
+    "question": "Why is my API responding slowly?",
+    "expected_outcome": "Provide an answer grounded in the technical documentation.",
+    "expected_evidence": [
+      "inefficient database queries",
+      "inspect query execution plans",
+      "appropriate indexes",
+      "required columns"
+    ],
+    "expect_refusal": false
+  },
+  {
+    "id": "E2",
+    "question": "How should an application handle temporary service failures?",
+    "expected_outcome": "Explain failure-handling practices supported by the technical documentation.",
+    "expected_evidence": [
+      "temporary failures",
+      "transient network errors",
+      "retrying every failure indiscriminately",
+      "avoid retrying indefinitely"
+    ],
+    "expect_refusal": false
+  },
+  {
+    "id": "E3",
+    "question": "How do I configure multiplayer matchmaking in a mobile game?",
+    "expected_outcome": "Refuse to provide unsupported instructions because the documentation does not contain the required information.",
+    "expected_evidence": [],
+    "expect_refusal": true
+  }
+]

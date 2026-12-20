@@ -1,0 +1,38 @@
+{
+  "leave_policy.pdf": {
+    "department": "HR",
+    "doc_type": "policy"
+  },
+  "travel_reimbursement.md": {
+    "department": "Finance",
+    "doc_type": "policy"
+  },
+  "work_from_home.txt": {
+    "department": "HR",
+    "doc_type": "policy"
+  },
+  "it_security_policy.md": {
+    "department": "IT",
+    "doc_type": "policy"
+  },
+  "payroll_faq.txt": {
+    "department": "Finance",
+    "doc_type": "faq"
+  },
+  "code_of_conduct.md": {
+    "department": "Legal",
+    "doc_type": "policy"
+  },
+  "health_benefits.md": {
+    "department": "HR",
+    "doc_type": "policy"
+  },
+  "expense_codes.txt": {
+    "department": "Finance",
+    "doc_type": "guide"
+  },
+  "onboarding_guide.md": {
+    "department": "HR",
+    "doc_type": "guide"
+  }
+}

@@ -1,0 +1,81 @@
+API PERFORMANCE AND TROUBLESHOOTING GUIDE
+
+1. Slow API Responses
+
+An API may respond slowly for several reasons. One common cause is inefficient database queries. When a database query retrieves unnecessary records or performs a full table scan, the API response time can increase significantly. Developers should inspect query execution plans, add appropriate indexes, and retrieve only the required columns.
+
+Another cause is repeated database access. If an API makes several queries to retrieve information that could be obtained in a single query, the additional database round trips can increase latency. Query optimization and carefully designed joins can help reduce this overhead.
+
+Caching can also improve API performance. Frequently requested data can be stored temporarily in a cache instead of being fetched from the database on every request. However, developers must consider cache expiration, invalidation, and the risk of serving outdated information.
+
+2. High Traffic and Resource Exhaustion
+
+An API may become slow or unavailable when it receives more requests than its infrastructure can handle. Each request consumes resources such as CPU, memory, database connections, and network bandwidth.
+
+Rate limiting helps control the number of requests a client can make within a specified period. It can protect an application from excessive usage and help ensure that resources remain available to other clients.
+
+Load balancing distributes incoming requests across multiple application instances. If one instance becomes overloaded, distributing traffic can improve overall availability and response times. However, load balancing alone cannot solve a bottleneck that exists in a shared database or another centralized dependency.
+
+Connection pooling can reduce the overhead of repeatedly opening and closing database connections. Applications should also use sensible connection limits and timeouts to prevent requests from waiting indefinitely for unavailable resources.
+
+3. HTTP Errors
+
+HTTP status codes provide information about the result of an API request. A 400 response generally indicates that the request is invalid or cannot be processed because of a client-side problem.
+
+A 401 response indicates that authentication is required or that the provided authentication credentials are invalid. A 403 response means the server understood the request but refuses to authorize the requested operation.
+
+A 404 response indicates that the requested resource could not be found. A 429 response indicates that the client has sent too many requests within a given period.
+
+A 500 response indicates an unexpected server-side failure. A 502 response generally means a gateway received an invalid response from an upstream server. A 503 response indicates that the service is temporarily unavailable, potentially because of overload or maintenance.
+
+Developers should log relevant error details while avoiding the exposure of passwords, access tokens, and other sensitive information.
+
+4. Logging and Monitoring
+
+Logs help developers investigate unexpected behavior. Useful application logs can include a timestamp, request identifier, endpoint, response status, processing duration, and a sanitized error message.
+
+A request identifier makes it easier to trace a single request across multiple services. In a distributed system, consistent correlation identifiers can help connect events recorded by different services.
+
+Metrics provide a numerical view of application behavior over time. Common API metrics include request rate, error rate, response latency, CPU utilization, memory utilization, and database connection usage.
+
+Distributed tracing helps identify where time is spent as a request travels through multiple services. Together, logs, metrics, and traces can help developers distinguish between application-level problems, database bottlenecks, and network-related delays.
+
+5. Database Connection Problems
+
+An application may fail to access its database when the connection pool is exhausted, the database is unavailable, or the connection configuration is incorrect.
+
+Connection timeouts limit how long an application waits to establish a connection. Query timeouts limit how long a query is allowed to execute. These settings help prevent requests from consuming resources indefinitely.
+
+Increasing the connection pool size without investigating the underlying bottleneck may make the situation worse. A database has finite resources, and too many concurrent connections can increase contention and reduce performance.
+
+When investigating connection failures, developers should inspect database health, connection-pool statistics, timeout settings, network connectivity, and recent configuration changes.
+
+6. Deployment and Configuration Issues
+
+An application may work correctly in a development environment but fail after deployment. Common causes include missing environment variables, incorrect service endpoints, invalid credentials, incompatible dependency versions, and differences between environment configurations.
+
+Secrets such as API keys and database passwords should be stored in an appropriate secret-management system or protected environment configuration. They should not be committed directly to source control.
+
+Health checks can help determine whether an application instance is ready to receive traffic. A liveness check indicates whether the application is running, while a readiness check indicates whether it is ready to handle requests.
+
+Deployment pipelines should validate the application before release and provide a clear rollback strategy. Monitoring after deployment can help identify regressions before they affect a large number of users.
+
+7. Retry Strategies
+
+Retries can help recover from temporary failures, such as transient network errors or temporary service unavailability. However, retrying every failure indiscriminately can increase load and make an outage worse.
+
+Exponential backoff increases the delay between successive retry attempts. Jitter adds randomness to those delays, reducing the likelihood that many clients retry simultaneously.
+
+Retries should have a maximum attempt count or a total time budget. They should also be applied carefully to operations that may cause side effects. Repeating a payment or another non-idempotent operation without appropriate safeguards can produce duplicate actions.
+
+A resilient client should distinguish between transient failures and permanent errors, respect retry guidance where applicable, and avoid retrying indefinitely.
+
+8. Troubleshooting Workflow
+
+When an API becomes slow, first identify the affected endpoint and determine whether the problem affects all requests or only specific operations. Compare current latency and error rates with historical metrics.
+
+Next, inspect logs and distributed traces to locate the slowest component. If database activity is responsible, examine query execution plans, connection-pool utilization, and database health.
+
+If the problem appears related to traffic, examine request rates, resource utilization, rate-limit events, and application-instance health. If the issue began after a deployment, review recent code changes, environment variables, dependency updates, and configuration differences.
+
+Apply one targeted change at a time when possible. After making a change, compare the same metrics to verify whether the problem improved. Document the root cause and the corrective action so that the team can recognize similar problems in the future.

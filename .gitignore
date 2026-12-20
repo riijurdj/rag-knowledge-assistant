@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+
+# Added Dec 20, 2026 before the first push
+# vector index (19 MB): rebuilt by ingesting data/test_corpus
+src/chroma_data/
+.claude/
+.DS_Store
+# old Day 4 backup
+app_day4_backup.py
+# personal interview prep (resignation answers, employer details): keep private
+docs/resume-defense.md

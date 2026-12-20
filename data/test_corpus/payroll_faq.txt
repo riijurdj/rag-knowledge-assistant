@@ -1,0 +1,28 @@
+PAYROLL FAQ
+
+Q: When is my salary credited each month?
+A: Salary is credited on the last working day of each month. If the last working day falls on a weekend or public holiday, salary is credited on the preceding business day instead.
+
+Q: What is Form 16?
+A: Form 16 is the annual tax certificate summarizing salary paid and tax deducted at source for the financial year. Form 16 is issued by June 15 each year and is available for download from the payroll portal.
+
+Q: What does LOP mean on my payslip?
+A: LOP stands for Loss of Pay. LOP is deducted when an employee takes unpaid leave, which happens when leave is taken beyond the annual leave entitlement (18 days per calendar year) or beyond the sick leave entitlement (10 days per calendar year). LOP is calculated as a per-day deduction based on the employee's monthly salary divided by the number of working days that month.
+
+Q: When are payslips available?
+A: Payslips for a given month are published on the payroll portal starting the 1st of the following month.
+
+Q: How long does it take for a reimbursement to be paid?
+A: Approved reimbursements, including travel expenses and the monthly internet stipend, are processed within two payroll cycles of approval.
+
+Q: When are tax declarations due?
+A: Tax declarations for the current financial year must be submitted through the payroll portal by March 31.
+
+Q: Who do I contact about a payroll discrepancy?
+A: Email payroll@company.internal with your employee ID and a description of the discrepancy. Payroll aims to respond within 3 business days.
+
+Q: Can I change my bank account for salary deposit?
+A: Yes. Submit a bank account change request through the payroll portal at least 10 business days before the next salary credit date to ensure the change takes effect in that cycle.
+
+Q: Are bonuses taxed differently from regular salary?
+A: Bonuses are taxed in the month they are paid, at the applicable marginal tax rate, and are reflected separately on that month's payslip and in the annual Form 16.
